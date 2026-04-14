@@ -24,4 +24,4 @@ This Python-based smart eligibility checker determines a user’s:
 2. Navigate to project folder
 3. Run:
 ```bash
-python smart-eligibility_checker.py# Smart-Eligibility-Checker
+python smart-eligibility_checker.py
